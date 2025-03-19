@@ -32,6 +32,20 @@ Easy shopping and search processes
 
 ## Class diagram
 
-![](https://github.com/lfposadac/ProyectoTopicosSoftware/blob/main/ClothesProject/Diagramas/Diagrama%20de%20caso%20de%20uso.pdf)
+![](https://github.com/lfposadac/ProyectoTopicosSoftware/blob/main/ClothesProject/Diagramas/Diagrama%20de%20caso%20de%20uso.png)
+
 ## Architecture diagram
 
+![](https://github.com/lfposadac/ProyectoTopicosSoftware/blob/main/ClothesProject/Diagramas/ArquitecturaMVC.drawio.png)
+
+## Flow diagram
+
+![](https://github.com/lfposadac/ProyectoTopicosSoftware/blob/main/ClothesProject/Diagramas/ArquitecturaMVC.drawio.png)
+
+## C4 diagram 
+
+![](https://github.com/lfposadac/ProyectoTopicosSoftware/blob/main/ClothesProject/Diagramas/C4Contexto.drawio.png)
+
+![](https://github.com/lfposadac/ProyectoTopicosSoftware/blob/main/ClothesProject/Diagramas/C4Contenedores.drawio.png)
+
+![](https://github.com/lfposadac/ProyectoTopicosSoftware/blob/main/ClothesProject/Diagramas/C4Componentes.drawio.png)
