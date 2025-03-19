@@ -1,0 +1,1 @@
+Se va seguir la guia de Java google https://github.com/google/google-java-format
