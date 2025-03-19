@@ -40,7 +40,7 @@ Easy shopping and search processes
 
 ## Flow diagram
 
-![](https://github.com/lfposadac/ProyectoTopicosSoftware/blob/main/ClothesProject/Diagramas/ArquitecturaMVC.drawio.png)
+![](https://github.com/lfposadac/ProyectoTopicosSoftware/blob/main/ClothesProject/Diagramas/Arquitectura.drawio.png)
 
 ## C4 diagram 
 
